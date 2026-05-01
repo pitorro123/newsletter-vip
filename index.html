@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newsletter VIP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Registro de Newsletter VIP</h1>
+    <form id="form-suscriptor">
+      <div class="field">
+        <label for="input-correo">Correo Electrónico:</label>
+        <input type="text" id="input-correo" placeholder="usuario@ejemplo.com" autocomplete="off" />
+        <span class="error-msg"></span>
+      </div>
+      <div class="field">
+        <label for="select-plan">Tipo de Plan:</label>
+        <select id="select-plan">
+          <option value="Gratis">Gratis</option>
+          <option value="Premium">Premium</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-submit">Registrar Suscriptor</button>
+    </form>
+    <hr/>
+    <h2>Lista de Suscriptores</h2>
+    <div class="btn-group">
+      <button id="btn-premium" class="btn-filter">Ver solo Premium</button>
+      <button id="btn-gratis"  class="btn-filter">Ver solo Gratis</button>
+      <button id="btn-todos"   class="btn-filter active">Ver Todos</button>
+    </div>
+    <ul id="lista-resultado"></ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
